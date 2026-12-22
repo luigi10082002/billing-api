@@ -7,16 +7,24 @@
     "test": "vitest run",
     "dev": "tsx watch src/server.ts",
     "build": "tsc",
-    "start": "node dist/server.js"
+    "start": "node dist/server.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "^3.10.3",
     "tsx": "^4.23.16",
-    "typescript": "^7.0.2",
+    "typescript": "~6.0.0",
+    "typescript-eslint": "^8.76.0",
     "vitest": "^5.1.2"
   },
   "dependencies": {
