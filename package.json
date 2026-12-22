@@ -2,12 +2,12 @@
   "name": "projeto-api-cobrancas",
   "version": "1.0.0",
   "description": "Portfolio Project 01: Billing API in Node.js + TypeScript.",
-  "main": "dist/index.js",
+  "main": "dist/server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "npx tsx watch src/index.ts",
+    "dev": "tsx watch src/server.ts",
     "build": "tsc",
-    "start": "node dist/index.js"
+    "start": "node dist/server.js"
   },
   "keywords": [],
   "author": "",
@@ -17,5 +17,8 @@
     "@types/node": "^26.6.12",
     "tsx": "^4.23.16",
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "fastify": "^5.12.10"
   }
 }
